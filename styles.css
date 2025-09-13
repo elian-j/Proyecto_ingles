@@ -1,0 +1,47 @@
+body {
+  font-family: 'Inter', sans-serif;
+  color: #333;
+}
+
+.bg-primary {
+  background-color: #0056b3 !important; /* azul fuerte profesional */
+}
+
+.service-card {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.process-step {
+  background: #ffffff33;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.testimonial {
+  background: #f8f9fa;
+}
+
+#apply input, #apply textarea {
+  border-radius: 5px;
+}
+
+#apply .btn {
+  min-width: 150px;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  font-size: 0.9rem;
+}
